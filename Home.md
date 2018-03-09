@@ -1,7 +1,7 @@
 Welcome to the test-engine wiki!
 
 
-- Tutorial: Configuring your first yaml test
+- Tutorial: Configuring and Running your first yaml test
 - Test engine Components
 - Executing Tests
 - Integrating Tests into your builds
